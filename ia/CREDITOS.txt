@@ -1,0 +1,11 @@
+Reconocimiento de escenas en Quick Edits
+
+Modelo: ResNet18 entrenado con Places365 (365 tipos de lugar) por el equipo Places del MIT CSAIL.
+B. Zhou, A. Lapedriza, A. Khosla, A. Oliva y A. Torralba. "Places: A 10 million Image Database for Scene Recognition."
+IEEE Transactions on Pattern Analysis and Machine Intelligence, 2017. http://places2.csail.mit.edu
+Licencia del modelo: Creative Commons Attribution (CC BY), según los autores de Places365.
+Cambios: convertido a ONNX (versión publicada en github.com/TurdiyevIslombek/koz-models, SHA-256 verificado)
+y pesos comprimidos a int8 por canal para Quick Edits (mismo resultado principal en las pruebas).
+Lista de categorías: CSAILVision/places365 (licencia MIT).
+
+Motor: ONNX Runtime Web 1.22 (Microsoft, licencia MIT, ver LICENSE-onnxruntime.txt).
