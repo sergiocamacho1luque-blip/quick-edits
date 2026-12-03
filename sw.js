@@ -1,5 +1,5 @@
-const CACHE = 'quickedits-2.2.0';
-const CORE = ['./', 'index.html', 'dc-lite.js?v=2.2.0', 'manifest.json', 'ejemplo.jpg', 'icon-192.png', 'icon-512.png', 'icon-maskable.png'];
+const CACHE = 'quickedits-2.3.0';
+const CORE = ['./', 'index.html', 'dc-lite.js?v=2.3.0', 'manifest.json', 'ejemplo.jpg', 'icon-192.png', 'icon-512.png', 'icon-maskable.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('message', (e) => { if (e.data === 'skip') self.skipWaiting(); });
 const IA = 'quickedits-ia-1';
